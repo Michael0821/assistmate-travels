@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AssistMate Travel - Home</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>AssistMate Travel</h1>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="services.html">Services</a>
+        <a href="services.html">Book Now</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <h2>Your Trusted Travel Assistant ✈️</h2>
+    <p>Stress-free trips, flights, and unforgettable vacations.</p>
+    <a href="services.html" class="btn">Book Now</a>
+</section>
+
+<section>
+    <h2>Travel Made Simple</h2>
+    <p style="max-width:700px; margin:auto;">
+        AssistMate Travel provides professional assistance for flight bookings,
+        hotel reservations, tour packages, and visa processing.
+        We make your travel smooth and hassle-free.
+    </p>
+</section>
+
+<footer>
+    <p>© 2026 AssistMate Travel Agency | All Rights Reserved</p>
+</footer>
+
+<!-- Fade Animation Script -->
+<script>
+const sections = document.querySelectorAll("section");
+
+const observer = new IntersectionObserver(entries => {
+    entries.forEach(entry => {
+        if (entry.isIntersecting) {
+            entry.target.classList.add("show");
+        }
+    });
+}, { threshold: 0.2 });
+
+sections.forEach(section => {
+    observer.observe(section);
+});
+</script>
+
+</body>
+</html>

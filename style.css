@@ -1,0 +1,196 @@
+/* ===== Smooth Scroll ===== */
+html {
+    scroll-behavior: smooth;
+}
+
+/* ===== Reset ===== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background: #f8fbff;
+    color: #2c3e50;
+    line-height: 1.6;
+}
+
+/* ===== HEADER ===== */
+header {
+    background: #0077b6; /* Ocean Blue */
+    color: white;
+    padding: 18px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+header h1 {
+    font-size: 22px;
+    font-weight: 600;
+}
+
+nav a {
+    color: white;
+    margin-left: 25px;
+    text-decoration: none;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    opacity: 0.8;
+}
+
+/* ===== HERO ===== */
+.hero {
+    background: linear-gradient(rgba(0, 119, 182, 0.7), rgba(0, 180, 216, 0.6)),
+    url('https://source.unsplash.com/1600x900/?ocean,travel');
+    background-size: cover;
+    background-position: center;
+    text-align: center;
+    padding: 140px 20px;
+    color: white;
+    animation: fadeHero 1.2s ease;
+}
+
+@keyframes fadeHero {
+    from { opacity: 0; transform: translateY(30px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+.hero h2 {
+    font-size: 42px;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    font-size: 18px;
+    margin-bottom: 30px;
+    opacity: 0.95;
+}
+
+.btn {
+    background: white;
+    color: #0077b6;
+    padding: 14px 28px;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: 600;
+    transition: 0.3s;
+    display: inline-block;
+}
+
+.btn:hover {
+    background: #caf0f8;
+    transform: translateY(-3px);
+}
+
+/* ===== SECTION ===== */
+section {
+    padding: 80px 20px;
+    text-align: center;
+}
+
+section h2 {
+    font-size: 30px;
+    margin-bottom: 20px;
+    color: #0077b6;
+}
+
+/* ===== SERVICES ===== */
+.service-box {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 30px;
+    max-width: 1100px;
+    margin: 40px auto 0;
+}
+
+.service-item {
+    background: white;
+    padding: 35px 25px;
+    border-radius: 16px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+    text-decoration: none;
+    color: #2c3e50;
+    transition: 0.3s;
+}
+
+.service-item:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 15px 35px rgba(0,0,0,0.1);
+}
+
+.service-item h3 {
+    margin: 15px 0 10px;
+    font-size: 18px;
+}
+
+.service-item p {
+    font-size: 14px;
+    color: #666;
+}
+
+.service-icon {
+    font-size: 34px;
+}
+
+/* ===== FORM ===== */
+form {
+    background: white;
+    padding: 45px;
+    border-radius: 16px;
+    box-shadow: 0 15px 40px rgba(0,0,0,0.08);
+    max-width: 500px;
+    margin: 40px auto;
+}
+
+form input,
+form textarea {
+    width: 100%;
+    padding: 14px;
+    margin-bottom: 18px;
+    border: 1px solid #e0e0e0;
+    border-radius: 10px;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+form input:focus,
+form textarea:focus {
+    outline: none;
+    border-color: #0077b6;
+    box-shadow: 0 0 0 3px rgba(0,119,182,0.1);
+}
+
+form button {
+    width: 100%;
+    padding: 14px;
+    border: none;
+    background: #0077b6;
+    color: white;
+    border-radius: 10px;
+    font-size: 15px;
+    cursor: pointer;
+    transition: 0.3s;
+    font-weight: 600;
+}
+
+form button:hover {
+    background: #023e8a;
+}
+
+/* ===== FOOTER ===== */
+footer {
+    background: #0077b6;
+    color: white;
+    padding: 25px;
+    text-align: center;
+    margin-top: 60px;
+}

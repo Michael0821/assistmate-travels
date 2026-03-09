@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AssistMate Travel - Booking</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- HEADER -->
+<header>
+    <h1>AssistMate Travel</h1>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="services.html">Services</a>
+        <a href="booking.html">Booking</a>
+    </nav>
+</header>
+
+<!-- BOOKING SECTION -->
+<section>
+    <h2>Complete Your Booking</h2>
+
+    <form action="https://formsubmit.co/vincentpacursa@gmail.com" method="POST">
+
+    <input type="hidden" name="_captcha" value="false">
+    <input type="hidden" name="_subject" value="New Booking - AssistMate Travel">
+    <input type="hidden" name="_template" value="table">
+    <input type="hidden" name="_next" value="http://127.0.0.1:5500/thankyou.html">
+
+    <input type="text" name="Full Name" placeholder="Full Name" required>
+    <input type="email" name="Email" placeholder="Email Address" required>
+    <input type="Phone Number" name="Phone Number" placeholder="Phone Number" required>
+    <input type="text" name="Destination" placeholder="Destination" required>
+    <input type="date" name="Travel Date" required>
+    <textarea name="Additional Details" placeholder="Additional Details"></textarea>
+
+    <button type="submit">Submit Booking</button>
+
+</form>
+</section>
+
+<!-- FOOTER -->
+<footer>
+    <p>© 2026 AssistMate Travel Agency | All Rights Reserved</p>
+</footer>
+
+<!-- SCRIPT -->
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+
+    const params = new URLSearchParams(window.location.search);
+    const service = params.get("service");
+
+    if(service){
+        document.getElementById("selectedService").value = service;
+        document.getElementById("serviceDisplay").innerText =
+            "Selected Service: " + service;
+    }
+
+});
+</script>
+
+</body>
+</html>
